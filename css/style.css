@@ -1,0 +1,219 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+ul {
+  list-style: none;
+}
+#wrap {
+  width: 100%;
+  height: 100vh;
+  background: url(../img/bg1.jpg) no-repeat center / cover;
+  background-attachment: fixed;
+}
+
+/*header*/
+header ul {
+  display: flex;
+  gap: 20px;
+  color: white;
+  font-size: 20px;
+  padding: 20px 100px;
+}
+
+/*container*/
+#container {
+  width: 100%;
+  position: absolute;
+  bottom: 80px;
+}
+#container h1 {
+  margin: 100px;
+  width: 350px;
+}
+#container h1 img {
+  width: 100%;
+}
+
+#container .box {
+  width: 100%;
+  background: url(../img/bg1blur.jpg) no-repeat center -100px / cover;
+  background-attachment: fixed;
+  position: absolute;
+  bottom: 80px;
+}
+
+#container .box ul.on span {
+  animation: ani 1s infinite alternate;
+}
+@keyframes ani {
+  0% {
+    transform: translateX(0px);
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateX(-20px);
+    opacity: 1;
+  }
+}
+
+#container .box .xxx {
+  display: none;
+}
+
+#container .box > ul {
+  width: 100%;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+#container .box > ul:not(:nth-child(1)) {
+  margin-top: -1px;
+}
+#container .box > ul > li {
+  width: 80%;
+  margin: 0px auto;
+}
+#container .box .xxx {
+  width: 80%;
+  margin: 0px auto;
+}
+
+#container .title {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 25px;
+  color: white;
+  padding: 20px 0px;
+  box-sizing: border-box;
+}
+
+#container .title span i:nth-child(2) {
+  margin-left: -20px;
+}
+
+#container .con01 {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 100px;
+}
+
+#container .box > ul > li:nth-child(2) {
+  margin: 10px auto 35px;
+}
+#container .con01 .txt {
+  margin-left: 100px;
+  display: flex;
+  gap: 50px;
+}
+#container .txt h2 {
+  color: rgb(104, 104, 104);
+}
+#container .txt p {
+  color: rgb(125, 125, 125);
+}
+
+/*con02*/
+#container .con02 {
+  background: url(../img/ship.png) no-repeat right top / 250px 250px;
+}
+
+#container .con02 p {
+  width: 60%;
+  height: 250px;
+  color: #999;
+  line-height: 1.6rem;
+  overflow-y: auto; /*높이를 벗어나면 세로 스크롤바 생기게*/
+  padding-right: 30px;
+}
+
+.con02 p::-webkit-scrollbar {
+  width: 10px; /*스크롤바 너비*/
+}
+.con02 p::-webkit-scrollbar-thumb {
+  background-color: rgb(62, 114, 149);
+  border-radius: 10px;
+}
+.con02 p::-webkit-scrollbar-track {
+  background-color: rgba(154, 200, 236, 0.3);
+} /*스크롤바의 배경색상*/
+
+.ship {
+  text-align: right;
+}
+/*con03*/
+#container .con03 ul {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  /* border: 1px solid red; */
+  box-sizing: border-box;
+}
+.con03 h3 {
+  color: rgb(77, 77, 77);
+}
+.con03 h4 {
+  color: white;
+}
+
+.con03 li {
+  width: calc(100% / 5 - 20px);
+}
+.con03 img {
+  width: 100%;
+  height: 85%;
+  object-fit: cover;
+  border: 1px solid gray;
+}
+/*con04*/
+.con04 ul {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.con04 ul li {
+  width: calc(100% / 5);
+}
+.con04 img {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  border: 1px solid gray;
+}
+
+/*con05*/
+.con05 {
+  width: 100%;
+  padding: 20px 100px;
+  box-sizing: border-box;
+}
+
+.con05 p {
+  width: 400px;
+  height: 60px;
+  background-color: #fff;
+  border: 1px solid gray;
+  padding: 20px 10px;
+  margin-bottom: 10px;
+}
+
+/*footer*/
+footer {
+  width: 100%;
+  padding: 30px 50px;
+  box-sizing: border-box;
+  position: fixed;
+  left: 0px;
+  bottom: 0px;
+  text-align: right;
+  align-items: center;
+  color: white;
+}
